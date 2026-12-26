@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+scipy
+scikit-learn
+xgboost
+kmodes
+gower
+jinja2
+jupyter
